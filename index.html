@@ -134,6 +134,13 @@
       line-height: 1.25;
     }
 
+    .brand-line {
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 2px 8px;
+    }
+
     .brand-loc {
       font-size: 12px;
       color: var(--ink-muted);
@@ -475,7 +482,7 @@
     <header class="header">
       <div class="brand">
         <div class="logo" aria-hidden="true">天</div>
-        <div style="min-width:0">
+        <div class="brand-line" style="min-width:0">
           <div class="brand-name">천지인한방병원</div>
           <div class="brand-loc">광주 동구 남문로 679 (학동)</div>
         </div>
