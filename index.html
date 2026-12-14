@@ -113,25 +113,9 @@
 
     .brand {
       display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-      justify-content: center;
-      gap: 5px;
+      align-items: center;
+      gap: 10px;
       min-width: 0;
-    }
-
-    .brand-logo {
-      height: 30px;
-      width: auto;
-      max-width: 100%;
-      display: block;
-    }
-
-    @media (prefers-color-scheme: dark) {
-      .brand-logo {
-        filter: brightness(0) invert(1);
-        opacity: 0.93;
-      }
     }
 
     .logo {
@@ -654,8 +638,11 @@
   <div class="wrap">
     <header class="header">
       <div class="brand">
-        <img class="brand-logo" src="logo-blue.png" alt="천지인한방병원" />
-        <div class="brand-loc">광주 동구 남문로 679 (학동)</div>
+        <div class="logo" aria-hidden="true">天</div>
+        <div class="brand-line" style="min-width:0">
+          <div class="brand-name">천지인한방병원</div>
+          <div class="brand-loc">광주 동구 남문로 679 (학동)</div>
+        </div>
       </div>
     </header>
 
