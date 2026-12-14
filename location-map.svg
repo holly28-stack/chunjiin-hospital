@@ -60,6 +60,5 @@
   <text x="700" y="780" font-size="31" font-weight="800" fill="#1d4a2c">정류장 도보 1분</text>
 
   <!-- 하단 -->
-  <line x1="96" y1="916" x2="904" y2="916" stroke="#1d4a2c" stroke-width="2.5" opacity="0.45"/>
   <text x="500" y="952" font-size="21" font-weight="600" fill="#4a4a45" text-anchor="middle">※ 천지인한방병원은 남문로변, 학동·증심사입구역에서 도보 2분 거리입니다.</text>
 </svg>
