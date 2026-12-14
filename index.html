@@ -430,6 +430,141 @@
       color: var(--ink-muted);
     }
 
+    .map-card {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 8px;
+      margin-bottom: 10px;
+      display: grid;
+      gap: 8px;
+    }
+
+    .map-photo {
+      width: 100%;
+      display: block;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+    }
+
+    .map-caption {
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      text-align: right;
+      margin: -2px 2px 0 0;
+    }
+
+    .map-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .dir-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 12px 10px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      font-size: 13.5px;
+      font-weight: 700;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .dir-btn.dir-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .dir-btn.dir-primary {
+        color: #111615;
+      }
+    }
+
+    .bus-card {
+      margin-top: 10px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 13px;
+      display: grid;
+      gap: 8px;
+    }
+
+    .bus-head {
+      font-size: 13.5px;
+      font-weight: 700;
+    }
+
+    .bus-head span {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      margin-left: 4px;
+    }
+
+    .bus-lines {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .bus-chip {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 40px;
+      padding: 4px 9px;
+      border-radius: 7px;
+      font-size: 12.5px;
+      font-weight: 800;
+      font-family: "JetBrains Mono", monospace;
+      letter-spacing: 0.01em;
+    }
+
+    .bus-chip.main {
+      background: #dbe7f7;
+      color: #1b4d8f;
+    }
+
+    .bus-chip.branch {
+      background: #dcefe2;
+      color: #1c6b3f;
+    }
+
+    .bus-chip.express {
+      background: #fbe1e1;
+      color: #b03030;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .bus-chip.main {
+        background: rgba(90, 150, 220, 0.18);
+        color: #9fc4ee;
+      }
+      .bus-chip.branch {
+        background: rgba(90, 190, 130, 0.16);
+        color: #9ad8b1;
+      }
+      .bus-chip.express {
+        background: rgba(220, 110, 110, 0.18);
+        color: #f0a8a8;
+      }
+    }
+
+    .bus-note {
+      font-size: 12px;
+      color: var(--ink-muted);
+      line-height: 1.5;
+    }
+
     .copy-btn {
       justify-self: start;
       padding: 6px 11px;
@@ -567,9 +702,32 @@
         <h2>오시는 길</h2>
         <span>역세권 도보 2분</span>
       </div>
+      <div class="map-card">
+        <img class="map-photo" src="location-map.jpg" alt="천지인한방병원 위치 약도 (광주 동구 남문로 679)" loading="lazy" />
+        <div class="map-caption">약도 · 지도 데이터 © OpenStreetMap</div>
+        <div class="map-actions">
+          <a class="dir-btn dir-primary" href="tmap://route?goalname=천지인한방병원&goalx=126.9287663&goaly=35.1311715">🧭 티맵 길찾기</a>
+          <a class="dir-btn" href="https://map.naver.com/p/search/천지인한방병원" target="_blank" rel="noopener">🗺️ 네이버지도</a>
+        </div>
+      </div>
       <div class="addr-card">
         <div class="addr-main" style="user-select:text;">광주광역시 동구 남문로 679 (학동)</div>
         <div class="addr-sub">• 광주1호선 학동·증심사입구역 1번 출구 도보 2분<br/>• 삼익세라믹 아파트 건너편<br/>• 주차는 건물 뒤편 주차장 이용<br/>• 소태역 3번 출구 도보 12분<br/>• 주소를 길게 누르면 복사할 수 있어요</div>
+      </div>
+      <div class="bus-card">
+        <div class="bus-head">🚌 버스 <span>삼익세라믹 정류장 · 도보 1분</span></div>
+        <div class="bus-lines">
+          <span class="bus-chip main">11</span>
+          <span class="bus-chip main">15</span>
+          <span class="bus-chip main">25</span>
+          <span class="bus-chip branch">50</span>
+          <span class="bus-chip branch">56</span>
+          <span class="bus-chip branch">61</span>
+          <span class="bus-chip branch">228</span>
+          <span class="bus-chip express">1003</span>
+        </div>
+        <div class="bus-note">학동·증심사입구역 방향(1156)과 동구문화센터 방향(1155) 정류장 모두에서 11·15·25·50·61·228·1003번이 서고, 56번은 동구문화센터 방향에만 섭니다.</div>
+      </div>
       </div>
     </section>
 
