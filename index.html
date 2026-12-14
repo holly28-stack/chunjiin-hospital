@@ -113,9 +113,25 @@
 
     .brand {
       display: flex;
-      align-items: center;
-      gap: 10px;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: center;
+      gap: 5px;
       min-width: 0;
+    }
+
+    .brand-logo {
+      height: 30px;
+      width: auto;
+      max-width: 100%;
+      display: block;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .brand-logo {
+        filter: brightness(0) invert(1);
+        opacity: 0.93;
+      }
     }
 
     .logo {
@@ -638,11 +654,8 @@
   <div class="wrap">
     <header class="header">
       <div class="brand">
-        <div class="logo" aria-hidden="true">天</div>
-        <div class="brand-line" style="min-width:0">
-          <div class="brand-name">천지인한방병원</div>
-          <div class="brand-loc">광주 동구 남문로 679 (학동)</div>
-        </div>
+        <img class="brand-logo" src="logo-blue.png" alt="천지인한방병원" />
+        <div class="brand-loc">광주 동구 남문로 679 (학동)</div>
       </div>
     </header>
 
@@ -703,7 +716,7 @@
         <span>역세권 도보 2분</span>
       </div>
       <div class="map-card">
-        <img class="map-photo" src="location-map.jpg" alt="천지인한방병원 위치 약도 (광주 동구 남문로 679)" loading="lazy" />
+        <img class="map-photo" src="location-map.svg" alt="천지인한방병원 위치 약도 (광주 동구 남문로 679)" width="800" height="520" loading="lazy" />
         <div class="map-caption">약도 · 지도 데이터 © OpenStreetMap</div>
         <div class="map-actions">
           <a class="dir-btn dir-primary" href="tmap://route?goalname=천지인한방병원&goalx=126.9287663&goaly=35.1311715">🧭 티맵 길찾기</a>
@@ -727,7 +740,6 @@
           <span class="bus-chip express">1003</span>
         </div>
         <div class="bus-note">학동·증심사입구역 방향(1156)과 동구문화센터 방향(1155) 정류장 모두에서 11·15·25·50·61·228·1003번이 서고, 56번은 동구문화센터 방향에만 섭니다.</div>
-      </div>
       </div>
     </section>
 
